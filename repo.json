@@ -1,0 +1,85 @@
+{
+  "repo": "Lenovo-YOGA-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo YOGA Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo YOGA Intel (9 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "yoga"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/Yoga 13",
+      "slug": "lenovo-yoga-13-efi",
+      "title_en": "Lenovo Yoga 13",
+      "folder": "Lenovo-Yoga-13",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/Yoga 3 14",
+      "slug": "lenovo-yoga-3-14-efi",
+      "title_en": "Lenovo Yoga 3 14",
+      "folder": "Lenovo-Yoga-3-14",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/Yoga 3 Pro",
+      "slug": "lenovo-yoga-3-pro-efi",
+      "title_en": "Lenovo Yoga 3 Pro",
+      "folder": "Lenovo-Yoga-3-Pro",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/Yoga 4 Pro 900-13ISK",
+      "slug": "lenovo-yoga-4-pro-900-13isk-efi",
+      "title_en": "Lenovo Yoga 4 Pro 900-13ISK",
+      "folder": "Lenovo-Yoga-4-Pro-900-13ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/500-14IBD",
+      "slug": "lenovo-yoga-500-14ibd-efi",
+      "title_en": "Lenovo YOGA 500-14IBD",
+      "folder": "Lenovo-YOGA-500-14IBD",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/530-14IKB 710-14IKB 720-12IKB 720-13IKB",
+      "slug": "lenovo-yoga-530-14ikb-710-14ikb-720-12ikb-720-13ikb-efi",
+      "title_en": "Lenovo YOGA 530-14IKB 710-14IKB 720-12IKB 720-13IKB",
+      "folder": "Lenovo-YOGA-530-14IKB-710-14IKB-720-12IKB-720-13IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/Yoga 7 Pro C930-13IKB",
+      "slug": "lenovo-yoga-7-pro-c930-13ikb-efi",
+      "title_en": "Lenovo Yoga 7 Pro C930-13IKB",
+      "folder": "Lenovo-Yoga-7-Pro-C930-13IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/YOGA 710-14ISK",
+      "slug": "lenovo-yoga-710-14isk-efi",
+      "title_en": "Lenovo YOGA 710-14ISK",
+      "folder": "Lenovo-YOGA-710-14ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/YOGA/C940-14IIL",
+      "slug": "lenovo-yoga-c940-14iil-efi",
+      "title_en": "Lenovo YOGA C940-14IIL",
+      "folder": "Lenovo-YOGA-C940-14IIL",
+      "version": "1.0.8"
+    }
+  ]
+}
