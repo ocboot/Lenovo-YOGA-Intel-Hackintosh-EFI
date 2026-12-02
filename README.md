@@ -17,15 +17,15 @@
 
 ## Supported Models
 
-- **Lenovo Yoga 13** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-13-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-13-efi/)
-- **Lenovo Yoga 3 14** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-3-14-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-3-14-efi/)
-- **Lenovo Yoga 3 Pro** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-3-Pro-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-3-pro-efi/)
-- **Lenovo Yoga 4 Pro 900-13ISK** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-4-Pro-900-13ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-4-pro-900-13isk-efi/)
-- **Lenovo YOGA 500-14IBD** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-500-14IBD-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-500-14ibd-efi/)
-- **Lenovo YOGA 530-14IKB 710-14IKB 720-12IKB 720-13IKB** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-530-14IKB-710-14IKB-720-12IKB-720-13IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-530-14ikb-710-14ikb-720-12ikb-720-13ikb-efi/)
-- **Lenovo Yoga 7 Pro C930-13IKB** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-7-Pro-C930-13IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-7-pro-c930-13ikb-efi/)
-- **Lenovo YOGA 710-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-710-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-710-14isk-efi/)
-- **Lenovo YOGA C940-14IIL** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-C940-14IIL-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-c940-14iil-efi/)
+- **Lenovo Yoga 13** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-13-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-13-hackintosh-efi/)
+- **Lenovo Yoga 3 14** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-3-14-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-3-14-hackintosh-efi/)
+- **Lenovo Yoga 3 Pro** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-3-Pro-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-3-pro-hackintosh-efi/)
+- **Lenovo Yoga 4 Pro 900-13ISK** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-4-Pro-900-13ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-4-pro-900-13isk-hackintosh-efi/)
+- **Lenovo YOGA 500-14IBD** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-500-14IBD-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-500-14ibd-hackintosh-efi/)
+- **Lenovo YOGA 530-14IKB 710-14IKB 720-12IKB 720-13IKB** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-530-14IKB-710-14IKB-720-12IKB-720-13IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-530-14ikb-710-14ikb-720-12ikb-720-13ikb-hackintosh-efi/)
+- **Lenovo Yoga 7 Pro C930-13IKB** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yoga-7-Pro-C930-13IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-7-pro-c930-13ikb-hackintosh-efi/)
+- **Lenovo YOGA 710-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-710-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-710-14isk-hackintosh-efi/)
+- **Lenovo YOGA C940-14IIL** — [EFI Download](https://github.com/ocboot/Lenovo-YOGA-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-YOGA-C940-14IIL-EFI.7z) · [Details](https://ocboot.com/lenovo-yoga-c940-14iil-hackintosh-efi/)
 
 ## Installation Guide
 
